@@ -1,0 +1,13 @@
+[project]
+name = "sata-serialui"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.7.0",
+    "openpyxl>=3.1.0",
+    "pandas>=2.0.0",
+    "pyserial>=3.5",
+    "pyside6>=6.6.0",
+]
